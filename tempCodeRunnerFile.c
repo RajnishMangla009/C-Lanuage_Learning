@@ -1,5 +1,1 @@
-    // for(int i = 0; i < numsSize; i++){
-    //     if(nums[i] > x){
-    //         x = x+1;
-    //     }
-    // }
+  ptr[1] = 20;

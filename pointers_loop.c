@@ -1,14 +1,13 @@
 #include <stdio.h>
 
-void main(){
+void main() {
 
-    int arr[] = {1, 2, 3, 4};
+  int arr[] = {1, 2, 3, 4};
 
-    int *pointers = arr;
+  int *pointers = arr;
 
-    for(int i = 0; i < 4; i++){
-        printf("%d ", *pointers);
-        pointers++;
-    }
-
+  for (int i = 0; i < 4; i++) {
+    printf("%d ", *pointers);
+    pointers++;
+  }
 }

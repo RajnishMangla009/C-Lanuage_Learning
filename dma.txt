@@ -1,0 +1,7 @@
+The DMA stands for Dynammic Memory Allocation, and it allows the user to allocate, resize, and free memory at runtime
+
+Functions of DMA:-
+malloc() - memory allocation,
+calloc() - continous allocation,
+free() - free memory,
+realloc() - reallocates the momory
